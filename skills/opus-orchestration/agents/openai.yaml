@@ -1,0 +1,14 @@
+interface:
+  display_name: Opus Orkestrasyonu
+  short_description: Paralel ajanları kanıt, backlog ve commit notlarıyla yönet
+  default_prompt: Opus 5.6 ile işi bağımsız görevlere böl, uygun ajanları seç ve teslimleri
+    doğrula.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

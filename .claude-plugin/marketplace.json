@@ -1,0 +1,23 @@
+{
+  "name": "yapayzekalar",
+  "description": "yapayzekalar.org'un herkese açık ajan skill'leri",
+  "owner": {
+    "name": "yapayzekalar.org"
+  },
+  "plugins": [
+    {
+      "name": "orchestrate-fable",
+      "description": "Fable 5.2 yönetiminde büyük işleri paralel Claude ve Codex ajanlarına dağıtır, teslimleri bağımsız doğrulatır.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/orchestrate-fable"]
+    },
+    {
+      "name": "opus-orchestration",
+      "description": "Opus 5.6 yönetiminde büyük işleri paralel Claude ve Codex ajanlarına dağıtır, teslimleri bağımsız doğrulatır.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/opus-orchestration"]
+    }
+  ]
+}
