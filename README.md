@@ -6,8 +6,9 @@
 |---|---|---|
 | [`orchestrate-fable`](skills/orchestrate-fable/SKILL.md) | Büyük bir işi parçalara böler, paralel Claude ve Codex ajanlarına dağıtır, teslimleri bağımsız bir ajana doğrulatır | Fable 5.2 |
 | [`opus-orchestration`](skills/opus-orchestration/SKILL.md) | Aynı düzenin Opus ile yönetilen sürümü | Opus 5.6 |
+| [`codex-cli`](skills/codex-cli/SKILL.md) | Claude'un Codex CLI üzerinden GPT modellerine soru sormasını, iş yaptırmasını ve görsel ürettirmesini sağlar | Fark etmez |
 
-İkisi de aynı çalışma düzenini kurar:
+İki orkestrasyon skill'i aynı çalışma düzenini kurar:
 
 - Her işi zorluğuna göre uygun modele verir ve modele göre ayrı görev tarifi yazar.
 - İşleri tek bir `BACKLOG.md` dosyasında takip eder.
@@ -23,9 +24,10 @@
 /plugin marketplace add yapayzekalarorg/skills
 /plugin install orchestrate-fable@yapayzekalar
 /plugin install opus-orchestration@yapayzekalar
+/plugin install codex-cli@yapayzekalar
 ```
 
-İkisini birden kurmanız gerekmez, ana modelinize uyanı seçin.
+İki orkestrasyon skill'ini birden kurmanız gerekmez, ana modelinize uyanı seçin. Ajanların GPT modellerini de kullanmasını istiyorsanız yanına `codex-cli` skill'ini ekleyin.
 
 ### Elle
 
@@ -46,6 +48,11 @@ Projenizin klasöründe bir sohbet açın, skill'i çağırıp işi anlatın:
 ## Bilmeniz gerekenler
 
 - **Limit harcar.** Birden çok ajan aynı anda çalışır. Tek dosyalık küçük işlerde kullanmayın.
-- **Codex isteğe bağlıdır.** GPT modelleri ve görsel üretimi, bilgisayarınızda Codex CLI ile onu anlatan `codex-cli` adlı bir skill olmasını bekler. Bu repoda o skill yok. Yoksa Codex işleri beklemeye alınır, Claude tarafı çalışmaya devam eder.
+- **Codex isteğe bağlıdır.** GPT modelleri ve görsel üretimi için bu repodaki `codex-cli` skill'i, bilgisayarınızda kurulu Codex CLI ve açık bir OpenAI hesabı gerekir. Bunlar yoksa Codex işleri beklemeye alınır, Claude tarafı çalışmaya devam eder.
+- **`codex-cli` Windows'ta denendi.** Örnek komutlar PowerShell içindir.
 - **Model adları Aralık 2026'ya göredir.** Hesabınızda olmayan bir model varsa `SKILL.md` içindeki tabloyu kendinize göre değiştirin.
 - Skill'ler ajanınıza talimat verir. Kurmadan önce `SKILL.md` dosyasını okuyun.
+
+## Lisans
+
+[MIT](LICENSE). Telif satırını koruyarak kullanabilir, değiştirebilir ve paylaşabilirsiniz.

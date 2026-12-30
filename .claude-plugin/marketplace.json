@@ -18,6 +18,13 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/opus-orchestration"]
+    },
+    {
+      "name": "codex-cli",
+      "description": "Codex CLI ile GPT modellerine soru sorar, iş yaptırır ve görsel ürettirir.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/codex-cli"]
     }
   ]
 }
